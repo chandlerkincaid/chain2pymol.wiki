@@ -1,4 +1,4 @@
-Welcome to the chain2pymol wiki!
+##Welcome to the chain2pymol wiki!
 
 [CHAIN](http://www.chain.umaryland.edu/index.html) is a program for analyzing biological sequences and finding patterns, regions of interest, conservation, and much more.
 
